@@ -38,6 +38,6 @@ Welcome to the M5StickV wiki!
 * MaixPy IDEを実施
   * https://qiita.com/mayfair/items/d1a4ad360670c61ba0fa
   * ↑の手順で動作する
-
+  * <img width="1105" alt="スクリーンショット 2019-11-18 20 38 12" src="https://user-images.githubusercontent.com/13715724/69051164-e093ea00-0a46-11ea-9af4-3bbbcd76a9d2.png">
 
 
